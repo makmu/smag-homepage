@@ -5,5 +5,8 @@ dist/
 .env
 .DS_Store
 data/
-.agents
+.agents/*
+!.agents/skills/
+.agents/skills/*
+!.agents/skills/run-app/
 REVIEW.md
